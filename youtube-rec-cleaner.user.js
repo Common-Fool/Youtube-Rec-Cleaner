@@ -1,8 +1,32 @@
 // ==UserScript==
-// @name         YouTube Rec Cleaner
+// @name         YouTube Rec Cleaner
+// @name:ru      YouTube Rec Cleaner — скрыть миксы и «Не интересно» в один клик
+// @name:uk      YouTube Rec Cleaner — приховати мікси та «Не цікавить» в один клік
+// @name:de      YouTube Rec Cleaner – Mixe ausblenden, „Kein Interesse“ mit einem Klick
+// @name:es      YouTube Rec Cleaner – oculta los mixes y «No me interesa» en un clic
+// @name:pt-BR   YouTube Rec Cleaner – oculte mixes e “Não tenho interesse” em um clique
+// @name:fr      YouTube Rec Cleaner – masquer les mix et « Pas intéressé » en un clic
+// @name:it      YouTube Rec Cleaner – nascondi i mix e «Non mi interessa» con un clic
+// @name:pl      YouTube Rec Cleaner – ukryj składanki i „Nie interesuje mnie” jednym kliknięciem
+// @name:tr      YouTube Rec Cleaner – mix listelerini gizle, tek tıkla “İlgilenmiyorum”
+// @name:ja      YouTube Rec Cleaner – ミックスを非表示、ワンクリックで「興味なし」
+// @name:zh-CN   YouTube Rec Cleaner – 隐藏合辑，一键“不感兴趣”
+// @name:ko      YouTube Rec Cleaner – 믹스 숨기기, 클릭 한 번으로 '관심 없음'
 // @namespace    https://github.com/Common-Fool/Youtube-Rec-Cleaner
-// @version      2.1.2
-// @description  Cleans up YouTube recommendations: hides Mixes/Radio and adds one-click native feedback buttons ("Not interested" and "Don't recommend channel") to the home feed and Shorts. Every action goes through YouTube's own menu.
+// @version      2.1.3
+// @description  Hide YouTube Mixes and Radio and get one-click "Not interested" and "Don't recommend channel" buttons on the home feed and in Shorts. Every action goes through YouTube's own menu.
+// @description:ru Чистит рекомендации YouTube: скрывает миксы и радио, добавляет на главную и в Shorts кнопки «Не интересно» и «Не рекомендовать канал» в один клик. Все действия идут через меню самого YouTube.
+// @description:uk Очищає рекомендації YouTube: приховує мікси та радіо, додає на головну і в Shorts кнопки «Не цікавить» і «Не рекомендувати канал» в один клік. Усі дії йдуть через меню самого YouTube.
+// @description:de Räumt die YouTube-Empfehlungen auf: blendet Mixe und Radio aus und fügt der Startseite und Shorts Schaltflächen für „Kein Interesse“ und „Kanal nicht empfehlen“ mit einem Klick hinzu. Alles läuft über YouTubes eigenes Menü.
+// @description:es Limpia las recomendaciones de YouTube: oculta los mixes y la radio, y añade a la página principal y a Shorts botones de un clic para «No me interesa» y «No recomendar el canal». Todo pasa por el propio menú de YouTube.
+// @description:pt-BR Limpa as recomendações do YouTube: oculta mixes e rádio e adiciona à página inicial e aos Shorts botões de um clique para “Não tenho interesse” e “Não recomendar este canal”. Tudo passa pelo próprio menu do YouTube.
+// @description:fr Nettoie les recommandations YouTube : masque les mix et la radio, et ajoute à l'accueil et aux Shorts des boutons en un clic « Pas intéressé » et « Ne pas recommander la chaîne ». Tout passe par le menu de YouTube lui-même.
+// @description:it Ripulisce i consigli di YouTube: nasconde i mix e la radio e aggiunge alla home e agli Shorts pulsanti con un clic per «Non mi interessa» e «Non consigliare il canale». Tutto passa dal menu di YouTube stesso.
+// @description:pl Porządkuje rekomendacje YouTube: ukrywa składanki i radio oraz dodaje na stronie głównej i w Shorts przyciski „Nie interesuje mnie” i „Nie polecaj kanału” na jedno kliknięcie. Wszystko przez menu samego YouTube.
+// @description:tr YouTube önerilerini temizler: mix ve radyo listelerini gizler, ana sayfaya ve Shorts'a tek tıkla “İlgilenmiyorum” ve “Kanalı önerme” düğmeleri ekler. Her işlem YouTube'un kendi menüsü üzerinden yapılır.
+// @description:ja YouTube のおすすめを整理します。ミックスとラジオを非表示にし、ホームと Shorts に「興味なし」「チャンネルをおすすめに表示しない」をワンクリックで行うボタンを追加します。操作はすべて YouTube 自身のメニュー経由です。
+// @description:zh-CN 清理 YouTube 推荐：隐藏合辑和电台，并在首页和 Shorts 添加一键“不感兴趣”和“不推荐此频道”按钮。所有操作都通过 YouTube 自己的菜单完成。
+// @description:ko YouTube 추천을 정리합니다. 믹스와 라디오를 숨기고, 홈과 Shorts에 '관심 없음'과 '채널 추천 안함'을 클릭 한 번으로 누르는 버튼을 추가합니다. 모든 동작은 YouTube 자체 메뉴를 통해 이루어집니다.
 // @author       Common-Fool
 // @license      MIT
 // @homepageURL  https://github.com/Common-Fool/Youtube-Rec-Cleaner
@@ -18,7 +42,7 @@
 (() => {
     'use strict';
 
-    const VERSION = '2.1.2';
+    const VERSION = '2.1.3';
 
     /* ──────────────────────────── SETTINGS ──────────────────────────── */
     /*

@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.1.3 — 2026-12-11
+- The script's name and description are now also in Russian, Ukrainian, German, Spanish, Portuguese (Brazil), French, Italian, Polish, Turkish, Japanese, Chinese (Simplified) and Korean. Greasy Fork and userscript managers show them in the reader's language. No changes in behavior.
+
 ## 2.1.2 — 2026-10-31
 - Shorts: no more double scroll after "Don't recommend channel". The script now waits for YouTube's own scroll unless YouTube skipped it 3 times in a row.
 

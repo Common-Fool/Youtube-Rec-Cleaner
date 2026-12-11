@@ -2,7 +2,7 @@
 
 📢 Updates and new projects: [Telegram channel](https://t.me/common_fool)
 
-A userscript that cleans up YouTube recommendations:
+A free userscript for Tampermonkey and Violentmonkey that cleans up YouTube recommendations. It hides Mixes and Radio playlists and lets you tell YouTube "Not interested" or "Don't recommend channel" in one click, on the home feed and in Shorts, without opening the ⋮ menu every time:
 
 - **Hides Mixes and Radio** on the home page, in search and in the watch-page sidebar. Pure CSS, no flashing.
 - **Home feed:** an X on the thumbnail ("Not interested") and an X next to the channel name ("Don't recommend channel").
@@ -57,6 +57,17 @@ The script shows a small "Support the project" card at most once a week (the fir
 ```js
 localStorage['ytrc:cfg'] = JSON.stringify({ donate: { enabled: false } });
 ```
+
+## FAQ
+
+**How do I remove Mixes from YouTube recommendations?**
+Install the script. Mixes and Radio playlists disappear from the home page, search and the watch-page sidebar right away; there is nothing to set up.
+
+**How do I mark videos "Not interested" faster?**
+On the home feed, hover over a thumbnail and click the X; in Shorts, click ⊘ under the navigation arrows. The script clicks YouTube's own menu item, so your recommendations learn exactly as they would from a manual click.
+
+**Is it free? Does it collect any data?**
+It is free and open source under the MIT license. The script makes no network requests of its own, and its settings stay in your browser.
 
 ## Troubleshooting
 
